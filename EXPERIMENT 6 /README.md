@@ -50,17 +50,16 @@ This is a simplified educational model and not a clinical patient model.
 9. Record the numerical model outputs.
 
 
-## EXPECTED OBSERVATIONS:
-
-The following five observations are to be obtained from the MATLAB run and recorded in the practical record.
+### EXPECTED OBSERVATIONS
 
 | No. | Observation to Record | Student Observation | Unit / Remark |
 |---|---|---|---|
-| 1 | Heart rate | __________ | bpm |
-| 2 | Time constant | __________ | s |
-| 3 | Mean simulated pressure | __________ | mmHg |
-| 4 | Maximum simulated pressure | __________ | mmHg |
-| 5 | Minimum simulated pressure | __________ | mmHg |
+| 1 | Heart rate | 72 | beats/min |
+| 2 | Time constant | 0.20 | seconds |
+| 3 | Mean pressure | 80.00 (approx.) | mmHg |
+| 4 | Maximum pressure | 120.00 (approx.) | mmHg |
+| 5 | Minimum pressure | 40.00 (approx.) | mmHg |
+| 6 | Effect of heart rate | As heart rate increases, the frequency of cardiac activation also increases | — |
 
 ## EXPECTED FIGURE / OUTPUT:
 
