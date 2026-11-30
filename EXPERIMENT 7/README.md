@@ -1,1 +1,65 @@
 
+# EXPERIMENT 7
+
+## BLOOD PRESSURE REGULATION MODELS
+
+### AIM
+
+To simulate simplified negative-feedback regulation of blood pressure and study disturbance rejection.
+
+### INPUT
+
+No external dataset is required. Inputs are reference BP, initial BP, controller gain, time constant and disturbance.
+
+### INPUT FILE / PARAMETERS
+
+File name / model: MATLAB script
+
+| Parameter | Value |
+|---|---|
+| Time step (dt) | 0.01 s |
+| Simulation time | 0 to 60 s |
+| Reference BP (Pref) | 100 mmHg |
+| Initial BP (P0) | 90 mmHg |
+| Feedback gain (K) | 2 |
+| Time constant (tau) | 5 s |
+| Disturbance | -15 |
+
+### THEORY / PRINCIPLE
+
+A feedback controller compares measured pressure with a desired reference. The controller produces a compensatory signal. A temporary disturbance demonstrates how the closed loop responds and returns toward the reference.
+
+### PROCESSING FLOWCHART
+
+
+### PROCEDURE
+
+1. Set reference and initial pressure.
+2. Create a temporary disturbance.
+3. Calculate pressure error.
+4. Generate a proportional control signal.
+5. Simulate the physiological plant.
+6. Plot reference and controlled pressure.
+7. Compare several controller gains.
+
+
+### EXPECTED OBSERVATIONS
+
+| S.No. | Observation | Unit / Remark |
+|---|---|---|
+| 1 | Reference BP | mmHg |
+| 2 | Controller gain | — |
+| 3 | Minimum pressure during disturbance | mmHg |
+| 4 | Final pressure | mmHg |
+| 5 | Effect of gain | Compare response |
+
+### EXPECTED FIGURE / OUTPUT
+
+## FIGURE 1
+## FIGURE 2
+## FIGURE 3
+
+### RESULT
+
+The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.
+
