@@ -1,4 +1,4 @@
-## EXPERIMENT 4: DICOM Image Analysis
+## EXPERIMENT 4 : DICOM Image Analysis
 
 ## AIM
 
