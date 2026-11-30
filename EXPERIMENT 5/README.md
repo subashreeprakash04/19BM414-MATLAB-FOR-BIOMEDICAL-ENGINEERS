@@ -32,15 +32,15 @@ Biomedical classification uses measured features to predict predefined classes. 
 
 ### EXPECTED OBSERVATIONS
 
-The following five observations are to be obtained from the MATLAB run and recorded in the practical record.
+The following five observations are to be obtained from the MATLAB run and recorded in the student's practical record.
 
-| No. | Observation to Record  | Unit / Remark |
-|---|---|---|
-| 1 | Heart rate  | bpm |
-| 2 | Time constant  | s |
-| 3 | Mean simulated pressure  | mmHg |
-| 4 | Maximum simulated pressure  | mmHg |
-| 5 | Minimum simulated pressure  | mmHg |
+| No. | Observation to record | Student observation | Unit / remark |
+|---|---|---|---|
+| 1 | Total samples | ________________ | Number |
+| 2 | Number of predictors | ________________ | Number |
+| 3 | Training/test sample counts | ________________ | Number |
+| 4 | Test accuracy | ________________ | Percentage (%) |
+| 5 | Precision, recall and F1 for a class | ________________ | Values (0–1) |
 
 ### EXPECTED FIGURE / OUTPUT
 
