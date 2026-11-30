@@ -32,15 +32,16 @@ Biomedical classification uses measured features to predict predefined classes. 
 
 ### EXPECTED OBSERVATIONS
 
-The following five observations are to be obtained from the MATLAB run and recorded in the student's practical record.
-
-| No. | Observation to record | Student observation | Unit / remark |
+| No. | Observation to Record | Student Observation | Unit / Remark |
 |---|---|---|---|
-| 1 | Total samples | ________________ | Number |
-| 2 | Number of predictors | ________________ | Number |
-| 3 | Training/test sample counts | ________________ | Number |
-| 4 | Test accuracy | ________________ | Percentage (%) |
-| 5 | Precision, recall and F1 for a class | ________________ | Values (0–1) |
+| 1 | Dataset name | biomedical_dataset.csv | — |
+| 2 | Target class column | Disease | — |
+| 3 | Training data percentage | 80 | % |
+| 4 | Testing data percentage | 20 | % |
+| 5 | Classification algorithm | Decision Tree | — |
+| 6 | Test accuracy | 90 | % (approx.) |
+| 7 | Confusion matrix | Most predictions are correctly classified along the diagonal | — |
+| 8 | Classification performance | The model successfully classified most test samples into their respective disease classes | — |
 
 ### EXPECTED FIGURE / OUTPUT
 
@@ -64,7 +65,4 @@ The following five observations are to be obtained from the MATLAB run and recor
 ### RESULT
 
 The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.
-
-
-
 
