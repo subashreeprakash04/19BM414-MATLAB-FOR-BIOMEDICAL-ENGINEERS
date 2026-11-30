@@ -45,13 +45,13 @@ A feedback controller compares measured pressure with a desired reference. The c
 
 ### EXPECTED OBSERVATIONS
 
-| S.No. | Observation | Student Observation | Unit / Remark |
+| No. | Observation to Record | Student Observation | Unit / Remark |
 |---|---|---|---|
-| 1 | Reference BP | __________ | mmHg |
-| 2 | Controller gain | __________ | — |
-| 3 | Minimum pressure during disturbance | __________ | mmHg |
-| 4 | Final pressure | __________ | mmHg |
-| 5 | Effect of gain | __________ | Compare response |
+| 1 | Reference BP | 100 | mmHg |
+| 2 | Controller gain | 2 | — |
+| 3 | Minimum pressure during disturbance | 85.00 | mmHg (approx.) |
+| 4 | Final pressure | 100.00 | mmHg (approx.) |
+| 5 | Effect of gain | Higher gain provides faster pressure correction, while low gain produces slower correction | — |
 
 ### EXPECTED FIGURE / OUTPUT
 
