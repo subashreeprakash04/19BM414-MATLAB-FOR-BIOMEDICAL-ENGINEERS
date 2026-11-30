@@ -1,4 +1,4 @@
-## EXPERIMENT 3: Tumor Segmentation Using Thresholding and Region Growing
+## EXPERIMENT 3 : Tumor Segmentation Using Thresholding and Region Growing
 
 ## AIM:
 To segment a tumor-like region from a medical image using thresholding and region growing.
