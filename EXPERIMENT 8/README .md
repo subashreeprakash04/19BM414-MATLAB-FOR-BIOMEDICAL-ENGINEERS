@@ -29,38 +29,8 @@ Biomedical visualization is important for identifying trends, variability, distr
 
 ### PROCESSING FLOWCHART
 
-```text
-Start
-  |
-  v
-Generate or Import Biomedical Measurements
-  |
-  v
-Plot Physiological Time Series
-  |
-  v
-Create Two-Variable Time Plot
-  |
-  v
-Create Histogram
-  |
-  v
-Create Boxplot
-  |
-  v
-Create Scatter Plot
-  |
-  v
-Calculate Summary Statistics
-  |
-  v
-Display Results
-  |
-  v
-Stop
-```
+<img width="1808" height="870" alt="image" src="https://github.com/user-attachments/assets/e057f20a-5dde-4ffd-9d32-f18353cf92fb" />
 
-*Figure 8. Processing flow for Biomedical Data Visualization.*
 
 ### PROCEDURE
 
