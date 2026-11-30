@@ -1,4 +1,4 @@
-## EXPERIMENT 2: EEG Frequency Band Analysis
+## EXPERIMENT 2 : EEG Frequency Band Analysis
 
 ## AIM
 To analyse EEG frequency content and calculate the power in standard EEG bands.
