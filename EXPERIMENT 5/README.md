@@ -32,39 +32,27 @@ Biomedical classification uses measured features to predict predefined classes. 
 
 ### EXPECTED OBSERVATIONS
 
-The following five observations are to be obtained from the MATLAB run and recorded in the student's practical record.
+The following five observations are to be obtained from the MATLAB run and recorded in the practical record.
 
-| No. | Observation to record | Student observation | Unit / remark |
-|---|---|---|---|
-| 1 | Total samples | ________________ | Number |
-| 2 | Number of predictors | ________________ | Number |
-| 3 | Training/test sample counts | ________________ | Number |
-| 4 | Test accuracy | ________________ | Percentage (%) |
-| 5 | Precision, recall and F1 for a class | ________________ | Values (0–1) |
+| No. | Observation to Record  | Unit / Remark |
+|---|---|---|
+| 1 | Heart rate  | bpm |
+| 2 | Time constant  | s |
+| 3 | Mean simulated pressure  | mmHg |
+| 4 | Maximum simulated pressure  | mmHg |
+| 5 | Minimum simulated pressure  | mmHg |
 
 ### EXPECTED FIGURE / OUTPUT
 
-The MATLAB output consists of a confusion matrix and a decision tree visualization.
-
-The student's actual output may differ depending on the supplied dataset and parameter values.
-
-**Expected Figure 5:** Representative MATLAB output for Disease Classification Using Biomedical Datasets.
-
-**Expected output interpretation:** The confusion matrix should show correct predictions mainly on the diagonal. Actual performance depends on the supplied biomedical dataset.
+## FIGURE 1
+## FIGURE 2
+## FIGURE 3
+## FIGURE 4
 
 ### RESULT
 
 The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.
 
-**Final result / value:**
-
-______________________________________________________________________________
-
-**Conclusion:**
-
-______________________________________________________________________________
-8. Calculate accuracy and class-wise metrics.
-9. Display the confusion matrix and tree.
 
 
 
