@@ -34,7 +34,7 @@ This is a simplified educational model and not a clinical patient model.
 
 ## PROCESSING FLOWCHART:
 
-<img width="1097" height="355" alt="image" src="https://github.com/user-attachments/assets/d17bcce4-e703-4fc5-a6ae-814929f3f9ad" />
+
 
 
 ## PROCEDURE:
