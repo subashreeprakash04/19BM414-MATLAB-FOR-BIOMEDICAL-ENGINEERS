@@ -31,6 +31,8 @@ A feedback controller compares measured pressure with a desired reference. The c
 
 ### PROCESSING FLOWCHART
 
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/06550f26-eff8-46c0-9bf6-7e84a370638f" />
+
 
 ### PROCEDURE
 
