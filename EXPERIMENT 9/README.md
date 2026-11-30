@@ -74,13 +74,13 @@ Stop
 
 ### EXPECTED OBSERVATIONS
 
-| S.No. | Observation | Student Observation | Unit / Remark |
+| No. | Observation to Record | Student Observation | Unit / Remark |
 |---|---|---|---|
-| 1 | Reference input | __________ | Step |
-| 2 | Controller gain | __________ | 2 |
-| 3 | Plant transfer function | __________ | 1/(5s+1) |
-| 4 | Simulation time | __________ | 30 seconds |
-| 5 | Observed rise/settling response | __________ | From Scope waveform |
+| 1 | Reference input | Step input | — |
+| 2 | Controller gain | 2 | — |
+| 3 | Plant transfer function | 1/(5s + 1) | — |
+| 4 | Simulation time | 30 | seconds |
+| 5 | Observed rise/settling response | Output rises gradually and approaches the reference value smoothly, reaching a steady state | — |
 
 ### EXPECTED FIGURE / OUTPUT
 
