@@ -1,5 +1,5 @@
 
-# EXPERIMENT 6: Simulation of Heart Dynamics
+## EXPERIMENT 6 : Simulation of Heart Dynamics
 
 ## AIM:
 
