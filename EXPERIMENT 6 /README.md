@@ -54,13 +54,13 @@ This is a simplified educational model and not a clinical patient model.
 
 The following five observations are to be obtained from the MATLAB run and recorded in the practical record.
 
-| No. | Observation to Record  | Unit / Remark |
-|---|---|---|
-| 1 | Heart rate | bpm |
-| 2 | Time constant | s |
-| 3 | Mean simulated pressure | mmHg |
-| 4 | Maximum simulated pressure | mmHg |
-| 5 | Minimum simulated pressure | mmHg |
+| No. | Observation to Record | Student Observation | Unit / Remark |
+|---|---|---|---|
+| 1 | Heart rate | __________ | bpm |
+| 2 | Time constant | __________ | s |
+| 3 | Mean simulated pressure | __________ | mmHg |
+| 4 | Maximum simulated pressure | __________ | mmHg |
+| 5 | Minimum simulated pressure | __________ | mmHg |
 
 ## EXPECTED FIGURE / OUTPUT:
 
