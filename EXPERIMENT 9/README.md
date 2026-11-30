@@ -30,36 +30,8 @@ Simulink represents dynamic systems as connected blocks. The model contains a re
 
 ### PROCESSING FLOWCHART
 
-```text id="e9flow"
-Start
-  |
-  v
-Open or Create Simulink Model
-  |
-  v
-Add Step, Sum, Gain, Transfer Function,
-Scope and Feedback Blocks
-  |
-  v
-Connect Forward and Feedback Paths
-  |
-  v
-Set Solver and Stop Time
-  |
-  v
-Run the Simulation
-  |
-  v
-Inspect the Scope Waveform
-  |
-  v
-Record Response Characteristics
-  |
-  v
-Stop
-```
+<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/ebe595df-0a1d-4db0-a7e3-61bc75d9239e" />
 
-*Figure 9. Processing flow for Simulink Model for Physiological Systems.*
 
 ### PROCEDURE
 
