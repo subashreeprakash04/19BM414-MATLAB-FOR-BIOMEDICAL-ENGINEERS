@@ -28,6 +28,41 @@ Biomedical classification uses measured features to predict predefined classes. 
 5. Partition data into training and test sets.
 6. Train a decision tree.
 7. Predict the test set.
+
+
+### EXPECTED OBSERVATIONS
+
+The following five observations are to be obtained from the MATLAB run and recorded in the student's practical record.
+
+| No. | Observation to record | Student observation | Unit / remark |
+|---|---|---|---|
+| 1 | Total samples | ________________ | Number |
+| 2 | Number of predictors | ________________ | Number |
+| 3 | Training/test sample counts | ________________ | Number |
+| 4 | Test accuracy | ________________ | Percentage (%) |
+| 5 | Precision, recall and F1 for a class | ________________ | Values (0–1) |
+
+### EXPECTED FIGURE / OUTPUT
+
+The MATLAB output consists of a confusion matrix and a decision tree visualization.
+
+The student's actual output may differ depending on the supplied dataset and parameter values.
+
+**Expected Figure 5:** Representative MATLAB output for Disease Classification Using Biomedical Datasets.
+
+**Expected output interpretation:** The confusion matrix should show correct predictions mainly on the diagonal. Actual performance depends on the supplied biomedical dataset.
+
+### RESULT
+
+The experiment was performed successfully using MATLAB. The input was processed according to the stated method and the expected biomedical output was obtained.
+
+**Final result / value:**
+
+______________________________________________________________________________
+
+**Conclusion:**
+
+______________________________________________________________________________
 8. Calculate accuracy and class-wise metrics.
 9. Display the confusion matrix and tree.
 
