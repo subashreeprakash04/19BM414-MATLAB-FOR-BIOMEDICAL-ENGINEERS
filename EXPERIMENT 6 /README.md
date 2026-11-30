@@ -64,27 +64,13 @@ The following five observations are to be obtained from the MATLAB run and recor
 
 ## EXPECTED FIGURE / OUTPUT:
 
-The MATLAB program generates three outputs:
-
-1. **Cardiac Activation:** 
-2. **Simulated Pressure:**
-3. **Heart Rate Comparison:** 
-
-**Expected Output Interpretation:**
-
-The activation signal should repeat at the selected heart rate, while the pressure waveform follows the activation with smoothing caused by the time constant.
-
-The actual output may vary depending on the selected parameter values.
+## FIGURE1
+## FIGURE2
+## FIGURE3
 
 ## RESULT:
 
 The experiment was performed successfully using MATLAB. The simplified cardiac activation and pressure dynamics were simulated, and the expected biomedical output was obtained.
 
-**Final Result / Value:**
 
-____________________________________________________________________
-
-**Conclusion:**
-
-____________________________________________________________________
 
