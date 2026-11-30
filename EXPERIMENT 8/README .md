@@ -77,11 +77,11 @@ Stop
 
 | S.No. | Observation | Student Observation | Unit / Remark |
 |---|---|---|---|
-| 1 | Mean heart rate | __________ | bpm |
-| 2 | Standard deviation of heart rate | __________ | — |
-| 3 | Mean SpO2 | __________ | % |
-| 4 | Minimum SpO2 | __________ | % |
-| 5 | Correlation coefficient | __________ | — |
+| 1 | Mean heart rate | 72.14 | bpm |
+| 2 | Standard deviation of heart rate | 3.03 | — |
+| 3 | Mean SpO2 | 97.23 | % |
+| 4 | Minimum SpO2 | 96.26 | % |
+| 5 | Correlation coefficient | 0.025 | — |
 
 ### EXPECTED FIGURE / OUTPUT
 
